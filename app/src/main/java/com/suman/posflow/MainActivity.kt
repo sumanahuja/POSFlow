@@ -32,3 +32,11 @@ class MainActivity : ComponentActivity() {
     }
 }
 
+/*
+* .\gradlew.bat --version	Check Gradle and JVM versions
+.\gradlew.bat projects	List project modules
+.\gradlew.bat tasks	List available build tasks
+.\gradlew.bat assembleDebug	Build debug APK
+.\gradlew.bat testDebugUnitTest	Run local unit tests
+.\gradlew.bat :app:dependencies	Inspect dependency tree
+* */

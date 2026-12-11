@@ -44,7 +44,11 @@ import com.suman.posflow.ui.theme.PosPrimary
 import com.suman.posflow.ui.theme.PosSecondaryText
 
 @Preview(showBackground = true, showSystemUi = true)
-@Composable fun DashboardScreen () {
+@Composable fun DashboardScreen ( modifier: Modifier = Modifier,
+                                  onPurchaseClick: () -> Unit = {},
+                                  onRefundClick: () -> Unit = {},
+                                  onTransactionsClick: () -> Unit = {},
+                                  onSettlementClick: () -> Unit = {}) {
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -71,13 +75,13 @@ import com.suman.posflow.ui.theme.PosSecondaryText
                 title = "Purchase",
                 icon = Icons.Default.CreditCard,
                 modifier = Modifier.weight(1f),
-                onClick = {}
+                onClick = onPurchaseClick
             )
             DashBoardButton(
                 title = "Refund",
                 icon = Icons.Default.Undo,
                 modifier = Modifier.weight(1f),
-                onClick = {}
+                onClick = onRefundClick
             )
         }
         Row(
@@ -87,14 +91,14 @@ import com.suman.posflow.ui.theme.PosSecondaryText
                 title = "Transactions" ,
                 icon= Icons.Default.History,
                 modifier = Modifier.weight(1f),
-                onClick = {}
+                onClick = onTransactionsClick
             )
 
             DashBoardButton(
                 title = "Settlement",
                 icon = Icons.Default.Calculate,
                 modifier = Modifier.weight(1f),
-                onClick = {}
+                onClick =onSettlementClick
             )
         }
         Text(
